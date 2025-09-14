@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuskript - Publish anything</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-gray-900">Manuskript</h1>
+                    <span class="ml-2 text-sm text-gray-500">Publish anything</span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#articles" class="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Browse Articles</a>
+                    <a href="#write" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium">Write Article</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex min-h-screen flex-col items-center justify-between p-24">
+        <div class="z-10 max-w-5xl w-full items-center justify-between font-mono text-sm lg:flex">
+            <p class="fixed left-0 top-0 flex w-full justify-center border-b border-gray-300 bg-gradient-to-b from-zinc-200 pb-6 pt-8 backdrop-blur-2xl dark:border-neutral-800 dark:bg-zinc-800/30 dark:from-inherit lg:static lg:w-auto lg:rounded-xl lg:border lg:bg-gray-200 lg:p-4 lg:dark:bg-zinc-800/30">
+                Manuskript
+            </p>
+        </div>
+
+        <div class="relative flex place-items-center before:absolute before:h-[300px] before:w-[480px] before:-translate-x-1/2 before:rounded-full before:bg-gradient-radial before:from-white before:to-transparent before:blur-2xl before:content-[''] after:absolute after:-z-20 after:h-[180px] after:w-[240px] after:translate-x-1/3 after:bg-gradient-conic after:from-sky-200 after:via-blue-200 after:blur-2xl after:content-[''] before:dark:bg-gradient-to-br before:dark:from-transparent before:dark:to-blue-700 before:dark:opacity-10 after:dark:from-sky-900 after:dark:via-[#0141ff] after:dark:opacity-40 before:lg:h-[360px] z-[-1]">
+            <div class="text-center">
+                <h1 class="text-4xl font-bold text-center mb-4 gradient-text">
+                    Manuskript
+                </h1>
+                <p class="text-xl text-gray-600 text-center mb-8">
+                    Publish anything
+                </p>
+                <div class="space-x-4">
+                    <a href="#articles" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-colors">
+                        Browse Articles
+                    </a>
+                    <a href="#write" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium transition-colors">
+                        Write Article
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-32 grid text-center lg:max-w-5xl lg:w-full lg:mb-0 lg:grid-cols-3 lg:text-left">
+            <div class="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30">
+                <h2 class="mb-3 text-2xl font-semibold">
+                    Browse Knowledge{' '}
+                    <span class="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
+                        -&gt;
+                    </span>
+                </h2>
+                <p class="m-0 max-w-[30ch] text-sm opacity-50">
+                    Discover articles across 6 categories: Business, Finance, Marketing, Technology, Sports, and Culture.
+                </p>
+            </div>
+
+            <div class="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30">
+                <h2 class="mb-3 text-2xl font-semibold">
+                    Publish Freely{' '}
+                    <span class="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
+                        -&gt;
+                    </span>
+                </h2>
+                <p class="m-0 max-w-[30ch] text-sm opacity-50">
+                    Share your knowledge with the world. No login required - just write and publish.
+                </p>
+            </div>
+
+            <div class="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30">
+                <h2 class="mb-3 text-2xl font-semibold">
+                    Search & Filter{' '}
+                    <span class="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
+                        -&gt;
+                    </span>
+                </h2>
+                <p class="m-0 max-w-[30ch] text-sm opacity-50">
+                    Find exactly what you're looking for with our powerful search and category filtering.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Articles Section -->
+    <section id="articles" class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Featured Articles</h2>
+                <p class="text-xl text-gray-600">Discover insights across business, technology, culture, and more</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Article 1 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">Business</span>
+                        <span class="text-sm text-gray-500">8 min read</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">The Future of Remote Work</h3>
+                    <p class="text-gray-600 mb-3">How technology is reshaping the workplace and what it means for businesses.</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span>By Sarah Johnson</span>
+                        <span>Jan 15, 2024</span>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">Finance</span>
+                        <span class="text-sm text-gray-500">6 min read</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Cryptocurrency Market Analysis</h3>
+                    <p class="text-gray-600 mb-3">Understanding the current state of digital assets and investment opportunities.</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span>By Michael Chen</span>
+                        <span>Jan 10, 2024</span>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-purple-100 text-purple-800">Marketing</span>
+                        <span class="text-sm text-gray-500">5 min read</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">AI in Marketing: A Game Changer</h3>
+                    <p class="text-gray-600 mb-3">How artificial intelligence is transforming marketing strategies and customer engagement.</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span>By Emily Rodriguez</span>
+                        <span>Jan 5, 2024</span>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-gray-100 text-gray-800">Technology</span>
+                        <span class="text-sm text-gray-500">12 min read</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">The Rise of Quantum Computing</h3>
+                    <p class="text-gray-600 mb-3">Breaking down the next frontier in computational power and its implications.</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span>By Dr. Alex Kumar</span>
+                        <span>Jan 1, 2024</span>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-orange-100 text-orange-800">Sports</span>
+                        <span class="text-sm text-gray-500">7 min read</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Mental Health in Professional Sports</h3>
+                    <p class="text-gray-600 mb-3">Addressing the invisible challenges athletes face and the importance of mental wellness.</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span>By Marcus Thompson</span>
+                        <span>Dec 28, 2023</span>
+                    </div>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2 py-1 rounded-full text-xs font-medium bg-pink-100 text-pink-800">Culture</span>
+                        <span class="text-sm text-gray-500">4 min read</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">The Digital Renaissance</h3>
+                    <p class="text-gray-600 mb-3">How technology is reshaping art and culture in the modern world.</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span>By Isabella Martinez</span>
+                        <span>Dec 25, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Write Article Section -->
+    <section id="write" class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Write a New Article</h2>
+                <p class="text-xl text-gray-600">Share your knowledge with the Manuskript community</p>
+            </div>
+
+            <div class="bg-gray-50 rounded-lg p-8">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="title" class="block text-sm font-medium text-gray-700 mb-2">Article Title</label>
+                            <input type="text" id="title" name="title" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Enter a compelling title">
+                        </div>
+                        <div>
+                            <label for="category" class="block text-sm font-medium text-gray-700 mb-2">Category</label>
+                            <select id="category" name="category" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="business">Business</option>
+                                <option value="finance">Finance</option>
+                                <option value="marketing">Marketing</option>
+                                <option value="technology">Technology</option>
+                                <option value="sports">Sports</option>
+                                <option value="culture">Culture</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="subtitle" class="block text-sm font-medium text-gray-700 mb-2">Subtitle (Optional)</label>
+                        <input type="text" id="subtitle" name="subtitle" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Add a subtitle to provide more context">
+                    </div>
+
+                    <div>
+                        <label for="content" class="block text-sm font-medium text-gray-700 mb-2">Article Content</label>
+                        <textarea id="content" name="content" rows="10" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Write your article here..."></textarea>
+                    </div>
+
+                    <div class="flex justify-end space-x-4">
+                        <button type="button" class="px-4 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50">Cancel</button>
+                        <button type="submit" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">Publish Article</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Manuskript</h3>
+                    <p class="text-gray-400 text-sm">Publish anything - A minimalist platform for sharing knowledge across business, technology, culture, and more.</p>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Browse</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#articles" class="text-sm text-gray-400 hover:text-white">All Articles</a></li>
+                        <li><a href="#write" class="text-sm text-gray-400 hover:text-white">Create Article</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#articles" class="text-sm text-gray-400 hover:text-white">Business</a></li>
+                        <li><a href="#articles" class="text-sm text-gray-400 hover:text-white">Technology</a></li>
+                        <li><a href="#articles" class="text-sm text-gray-400 hover:text-white">Culture</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800">
+                <p class="text-center text-sm text-gray-400">© 2024 Manuskript. Built with HTML, CSS, and JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple form handling
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Article published successfully! (Demo mode - not actually saved)');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
